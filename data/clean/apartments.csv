@@ -1,0 +1,9 @@
+apartment,floor,family,sqm,has_mirpeset,monthly_fee
+1,1,Cohen,66,True,322
+2,1,Levi,114,False,378
+3,2,Mizrahi,106,True,402
+4,2,Peretz,91,False,332
+5,3,Biton,90,True,370
+6,3,Friedman,120,False,390
+7,4,Katz,66,False,282
+8,4,Azoulay,109,True,408
